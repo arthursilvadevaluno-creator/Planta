@@ -1,0 +1,213 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f3f8;
+    color: #263238;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(135deg, #263b59, #416b91);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 95%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.area-planta {
+    text-align: center;
+}
+
+.area-planta h2 {
+    margin-bottom: 20px;
+    color: #263b59;
+}
+
+/* PLANTA BAIXA */
+.planta {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.planta img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ÁREAS CLICÁVEIS */
+.comodo {
+    position: absolute;
+    display: block;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* RECEPÇÃO */
+.recepcao {
+    left: 5.4%;
+    top: 4.7%;
+    width: 35%;
+    height: 40.3%;
+}
+
+/* ESCRITÓRIO */
+.escritorio {
+    left: 41%;
+    top: 4.7%;
+    width: 53%;
+    height: 40.3%;
+}
+
+/* SALA DE REUNIÕES */
+.reunioes {
+    left: 5.9%;
+    top: 46.3%;
+    width: 34.4%;
+    height: 29.8%;
+}
+
+/* COPA */
+.copa {
+    left: 41%;
+    top: 46.3%;
+    width: 31.7%;
+    height: 29.8%;
+}
+
+/* BANHEIRO */
+.banheiro {
+    left: 73.6%;
+    top: 46.3%;
+    width: 20.5%;
+    height: 29.8%;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.comodo:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 3px solid #263b59;
+    border-radius: 5px;
+}
+
+/* TEXTO DE AJUDA */
+.dica {
+    margin: 18px 0 30px;
+    color: #526579;
+    font-size: 14px;
+}
+
+/* INFORMAÇÕES DOS CÔMODOS */
+.informacoes {
+    max-width: 800px;
+    margin: 25px auto;
+}
+
+.info {
+    display: none;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+    border-left: 6px solid #416b91;
+    margin-bottom: 25px;
+}
+
+/* MOSTRA SOMENTE O CÔMODO SELECIONADO */
+.info:target {
+    display: block;
+}
+
+.info h2 {
+    color: #263b59;
+    margin-bottom: 15px;
+}
+
+.info p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.info h3 {
+    margin-bottom: 10px;
+    color: #416b91;
+}
+
+.info ul {
+    padding-left: 25px;
+    line-height: 1.9;
+}
+
+/* BOTÃO VOLTAR */
+.voltar {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #416b91;
+    color: white;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.voltar:hover {
+    background-color: #263b59;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #263b59;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        width: 98%;
+        margin: 20px auto;
+    }
+
+    .info {
+        padding: 20px;
+    }
+
+    .comodo:hover {
+        border-width: 2px;
+    }
+}
